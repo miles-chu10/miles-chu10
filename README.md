@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Miles 👋
 
-<!--
-**miles-chu10/miles-chu10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**GTM Strategy** | **Revenue Operations** | **AI Workflow Automation**
 
-Here are some ideas to get you started:
+My background is in strategy and operations at OpenAI, Docusign and IBM. On the side, I build apps, AI tools and one haunted video game.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Salesforce](https://img.shields.io/badge/Salesforce-24292f?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-24292f?style=flat-square)
+![Snowflake](https://img.shields.io/badge/Snowflake-24292f?style=flat-square)
+![Tableau](https://img.shields.io/badge/Tableau-24292f?style=flat-square)
+![Apps Script](https://img.shields.io/badge/Apps_Script-24292f?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-24292f?style=flat-square)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-24292f?style=flat-square)
+![Codex](https://img.shields.io/badge/Codex-24292f?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude_Code-24292f?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-24292f?style=flat-square)
+
+## Projects
+
+### Apps and Extensions
+
+- 🗓️ **[DayBoard](https://getdayboard.com)** - Your whole day on one Mac screen: Google Calendar, Google Tasks, Apple Reminders and Gmail, without hopping between four apps
+- 🌳 **[TabGrove](https://chromewebstore.google.com/detail/tabgrove/mhjbenjjckdpnnbcklhahijidhdgeajc)** - Chrome brought your tabs back but lost the groups? TabGrove puts them back in place, with no duplicate tabs
+
+### AI and Revenue Tools
+
+- 🚩 **Deal Health Scorer** - Flags the deals most likely to slip before the forecast call, using pipeline data and quotes from the rep's own notes (prototype on synthetic data, not public yet)
+- 🏆 **[Live AI Leaderboard](https://claude.ai/artifact/22aEEci3hidEp4bCzDTsym)** - AI models ranked by their Artificial Analysis benchmark scores, because the top spot never stays put
+- 👉 **[Up Next](https://github.com/miles-chu10/up-next)** - Suggests the one step worth taking after each Claude Code turn, and runs nothing until you click
+
+### Just for Fun
+
+- 👻 **[Overwound](https://claude.ai/artifact/6GJ9WZZRmdSMovDXvHMT4C)** - A first-person shooter in a haunted music-box factory, where the wind-up workers move only on the beat. Play it in your browser
+
+## Connect
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-milesdchu.com-24292f?style=flat-square)](https://milesdchu.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-milesdchu-0a66c2?style=flat-square)](https://www.linkedin.com/in/milesdchu/)
