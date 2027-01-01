@@ -24,7 +24,7 @@ My background is in strategy and operations at OpenAI, Docusign and IBM. On the 
 
 ### AI and Revenue Tools
 
-- 🚩 **Deal Health Scorer** - Flags the deals most likely to slip before the forecast call, using pipeline data and quotes from the rep's own notes (prototype on synthetic data, not public yet)
+- 🚩 **[Deal Health Scorer](https://github.com/miles-chu10/deal-health-scorer)** - Finds the deals to challenge on your forecast call, from CRM data and risks Claude quotes from rep notes, then tests whether the AI earns its keep (on synthetic data)
 - 🏆 **[Live AI Leaderboard](https://claude.ai/artifact/22aEEci3hidEp4bCzDTsym)** - AI models ranked by their Artificial Analysis benchmark scores, because the top spot never stays put
 - 👉 **[Up Next](https://github.com/miles-chu10/up-next)** - Suggests the one step worth taking after each Claude Code turn, and runs nothing until you click
 
