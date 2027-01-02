@@ -20,7 +20,7 @@ My background is in strategy and operations at OpenAI, Docusign and IBM. On the 
 ### Apps and Extensions
 
 - 🗓️ **[DayBoard](https://getdayboard.com)** - Your whole day on one Mac screen: Google Calendar, Google Tasks, Apple Reminders and Gmail, without hopping between four apps
-- 🌳 **[TabGrove](https://chromewebstore.google.com/detail/tabgrove/mhjbenjjckdpnnbcklhahijidhdgeajc)** - Chrome brought your tabs back but lost the groups? TabGrove puts them back in place, with no duplicate tabs
+- 🗂️ **[Tabfetch](https://chromewebstore.google.com/detail/tabfetch/mhjbenjjckdpnnbcklhahijidhdgeajc)** - Chrome brought your tabs back but lost the groups? Tabfetch puts them back in place, with no duplicate tabs
 
 ### AI and Revenue Tools
 
